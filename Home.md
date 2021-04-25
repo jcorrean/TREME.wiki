@@ -1,2 +1,2 @@
-# Welcome to the TREME wiki!
+# Bienvenidos a la wiki de TREME!
 TREME es el acrónimo para "**T**ecnologías **R**eproducibles para la **E**nseñanza de la **M**etodología y la **E**stadística. El propósito de TREME es ofrecer un conjunto de herramientas actualizadas para docentes que tienen la responsabilidad de enseñar cursos universitarios de contenido fundamentalmente metodológicos y estadísticos (e.g., psicometría, técnicas de recolección de datos, estadística descriptiva, estadística inferencial, minería de texto o análisis estadísticos de textos, análisis de datos de red, u otros). La columna vertebral de TREME es el concepto de Reproducibilidad.
